@@ -1,7 +1,7 @@
 # HealthFlow — Healthcare Data Engineering & Analytics
 
 A browser-based student demonstration using **synthetic data only**. It is not a diagnostic, treatment or clinical decision system.
-
+Help the doctor to analysis the live patince record .
 ## Run on Windows
 1. Install Python 3.11+ from https://www.python.org/downloads/ and enable **Add Python to PATH**.
 2. Extract this ZIP.
