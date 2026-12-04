@@ -173,7 +173,6 @@ else:
     st.write('- Patient-wise descriptive analytics and interactive charts')
     st.markdown('### Planned cloud extension')
     st.write('Google Cloud Pub/Sub → Apache Beam / Dataflow → Cloud Storage (Bronze) → BigQuery (Silver / Gold) → Power BI.')
-    st.info('The uploaded project synopsis describes the GCP and Power BI architecture. This ZIP is a runnable local prototype; cloud deployment and Power BI connection still require your Google Cloud project, credentials/IAM setup and Power BI configuration.')
     st.markdown('### Technology stack')
     st.write('Python · Streamlit · Pandas · JSONL · SQL · pytest')
     st.markdown('### Team')
